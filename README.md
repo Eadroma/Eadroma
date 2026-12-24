@@ -8,6 +8,7 @@
         data flows, deployment and tooling.
       </p>
       <p>
+        <a href="https://portfolio.eadroma.dev">Portfolio</a> |
         <a href="https://github.com/Eadroma">GitHub</a> |
         <a href="https://linkedin.com/in/saif-boukottaya">LinkedIn</a> |
         <a href="https://twitter.com/eadroma">Twitter</a>

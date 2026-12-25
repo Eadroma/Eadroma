@@ -17,8 +17,8 @@ I build web interfaces with a strong focus on user experience, and I enjoy turni
 League of Legends companion app: Riot ID lookup, local match-history cache, champion statistics and progression insights.\
 `Rust` `Tauri` `TypeScript` `SCSS`
 
-### [BudgetPlanner](https://github.com/Eadroma/BudgetPlanner) · [Live demo ↗](https://budget-planner-six-rho.vercel.app)
-Ledger and budget tracker with custom Recharts visualizations.\
+### [BudgetPlanner](https://github.com/Eadroma/BudgetPlanner) · [Live app ↗](https://budget-planner-six-rho.vercel.app)
+Ledger and budget tracker with custom Recharts visualizations (sign-in required).\
 `Next.js` `Supabase` `TypeScript` `Recharts`
 
 ### [RiotAccountManager](https://github.com/Eadroma/RiotAccountManager)
